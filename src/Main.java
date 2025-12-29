@@ -1,64 +1,62 @@
+import java.util.Random;
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Task1.2.1");
-        int A1 = 47;
-        int A2 = 13;
-        int A3 = A1 / A2;
-        int A4 = A1 % A2;
-        System.out.println("47/13 = " + A3 + " и " + A4 + " в остатке.");
+        Random random = new Random();
+        System.out.println("TaskR1");
+        int A1 = 1;
+        int A2 = 10;
+        int A3 = random.nextInt(A2 - A1 + 1) + A1;
+        System.out.println("Рандомное число " + A3);
+
+        System.out.println();
+        System.out.println("TaskR2");
+        int B1 = 1;
+        int B2 = 2;
+        int B3 = random.nextInt(B2 - B1 + 1) + B1;
+        if (B3 == 1){
+            System.out.println("Орел");
+        } else if (B3 == 2){
+            System.out.println("Решка");
+        } else {
+            System.out.println("ERROR");
+        }
 
 
         System.out.println();
-        System.out.println("Task1.2.2");
-        int B1 = 12;
-        int B2 = B1 % 10;
-        int B3 = B1 / 10;
-        System.out.println("Сумма цифр числа " + B1 + " равна " + (B2 + B3));
+        System.out.println("TaskR3");
+        int C1 = 100;
+        int C2 = 500;
+        int C3 = random.nextInt(C2 - C1 + 1) + C1;
+        if (C3 % 50 == 0){
+            System.out.println("Бонус начислен");
+        } else {
+            System.out.println("Без бонуса");
+        }
+        System.out.println();
+        System.out.println("taskR4");
+        int number = 0;
+        System.out.print("Пароль: ");
+        while (number < 4){
+            int D2 = random.nextInt(10);
+            System.out.print(D2);
+            number++;
+        }
 
 
         System.out.println();
-        System.out.println("Task1.2.3");
-        int C = 345;
-        int C1 = C / 100;
-        int C2 = (C % 100) / 10;
-        int C3 = C % 10;
-        System.out.println("Сумма цифр числа " + C + " равна " + (C1 + C2 + C3));
-
-
         System.out.println();
-        System.out.println("Task1.2.4");
-        int D1 = 4899;
-        int D2 = 157;
-        int D3 = D1 + D2;  // сумма двух покупок
-        double D4 = D3 * 0.9;    // сумма с учетом скидки
-        double D5 = D3 - D4;
-        System.out.println("Сумма покупки со скидкой составляет " + D4 + " рублей. Сумма скидки составила " + D5 + " рублей." );
-
-
-        System.out.println();
-        System.out.println("Task1.2.5");
-        int E1 = 73;  //цена апельсинов
-        int E2 = 95;  //цена бананов
-        double E3 = (E1 * 10 * 0.85) + (E2 * 2);
-        System.out.println("Сумма покупки с учетом скидки составила " + E3 + " рублей.");
-
-        int E4 = 2870; //цена шампанского
-        int E5 = 27; //цена хлеба
-        double E6 = (E4 * 7 * 0.5) + E5;
-        System.out.println("Сумма покупки с учетом скидки составила " + E6 + " рублей.");
-
-        int E7 = 436; //цена шампиньонов
-        int E8 = 578; //цена белых грибов
-        double E9 = (E7 * 2.5) + (E8 * 0.95 * 3.75);
-        System.out.println("Сумма покупки с учетом скидки составила " + E9 + " рублей.");
-
-        System.out.println();
-        System.out.println("Task1.2.6");
-        double x = 0.40;
-        double y = 0.87;
-        double xy1 = (11 * x) + y;
-        double xy2 = (x + (10 * y)) - (15 * (x / y));
-        System.out.println("11 * x + y = " + xy1);
-        System.out.println("(x + 10 * y) - 15 * (x / y) = " + xy2);
+        System.out.println("TaskR5");
+        int randomNumber = random.nextInt(20) + 1;
+        int attempt;
+        for (int i = 1; i <= 5; i++){
+            attempt = random.nextInt(20)+1;
+            if (attempt == randomNumber){
+                System.out.println("Число угадано! Попытка №" + i);
+                break;
+            }
+            if (i == 5){
+                System.out.println("Число не угадано.");
+            }
+        }
     }
 }
