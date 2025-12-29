@@ -52,7 +52,6 @@ public class Main {
         double E9 = (E7 * 2.5) + (E8 * 0.95 * 3.75);
         System.out.println("Сумма покупки с учетом скидки составила " + E9 + " рублей.");
 
-
         System.out.println();
         System.out.println("Task1.2.6");
         double x = 0.40;
